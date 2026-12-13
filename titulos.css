@@ -1,0 +1,163 @@
+body {
+    background-color: rgb(229, 229, 229);
+    text-rendering: optimizelegibility;
+    font-family: Arial, sans-serif;
+    min-width: 320px;
+}
+
+body {
+    color: hsla(0, 0%, 0%, 0.8);
+    font-family: 'Roboto', sans-serif;
+    font-weight: normal;
+    word-wrap: break-word;
+    font-kerning: normal;
+    -moz-font-feature-settings: "kern", "liga", "clig", "calt";
+    -ms-font-feature-settings: "kern", "liga", "clig", "calt";
+    -webkit-font-feature-settings: "kern", "liga", "clig", "calt";
+    font-feature-settings: "kern", "liga", "clig", "calt";
+}
+
+
+header {
+
+    background-color: #cc0000;
+    z-index: 1111;
+    margin: 0px auto;
+    color: #fff;
+    margin-bottom: 0px;
+    text-align: center;
+    top: 0px;
+    color: rgb(255, 255, 255);
+    padding-top: 20px;
+    z-index: 1111;
+    width: 100vw;
+    text-align: center;
+    color: #fff;
+
+}
+
+img {
+
+    max-width: 150px;
+    height: auto;
+}
+
+
+.container {
+
+    background-color: #f2f2f2;
+    
+    padding: 10px;
+    border-radius: 15px;
+
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    max-width: 800px;
+    /* Define a largura máxima do contêiner */
+
+
+    margin: 0 auto;
+    /* Centralizar o contêiner horizontalmente */
+
+
+    background-color: #f2f2f2;
+    /* Cor de fundo do contêiner */
+
+
+    padding: 20px;
+    /* Espaçamento interno do contêiner */
+
+}
+
+figure {
+    border-spacing: 0;
+    border-collapse: inherit;
+    background-color: transparent;
+    border-bottom: 1px solid #f3f4f5;
+    display: table;
+    width: auto;
+}
+
+ 
+
+table {
+
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-collapse: collapse;
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+    outline-color: transparent;
+}
+
+nav {
+
+    background-color: #333;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+
+
+nav {
+    margin-top: 10px;
+}
+
+nav ul {
+
+
+    list-style-type: none;
+    padding: 0;
+
+
+    margin: 0;
+    display: flex;
+
+
+    justify-content: center;
+}
+
+nav li {
+
+    margin: 5px;
+}
+
+P {
+    text-align: justify;
+    padding-bottom: 10px;
+}
+
+h2{
+    
+    text-align: center;
+}
+
+.direitos {
+    text-align: center;
+}
+
+footer {
+    background-color: #f2f2f2;
+    text-align: center;
+    margin: 10px;
+    padding: 10px 0;
+}

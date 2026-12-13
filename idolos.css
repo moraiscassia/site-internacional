@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+
+    background-color: #cc0000;
+    z-index: 1111;
+    margin: 0px auto;
+    color: #fff;
+    margin-bottom: 0px;
+    text-align: center;
+    top: 0px;
+    color: rgb(255, 255, 255);
+    padding-top: 20px;
+    z-index: 1111;
+    width: 100vw;
+    text-align: center;
+    color: #fff;
+}
+
+.container {
+
+    background-color: #f2f2f2;
+
+    padding: 10px;
+    border-radius: 15px;
+
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+
+
+}
+
+.container {
+    max-width: 800px;
+    /* Define a largura máxima do contêiner */
+
+
+    margin: 0 auto;
+    /* Centralizar o contêiner horizontalmente */
+
+
+    background-color: #f2f2f2;
+    /* Cor de fundo do contêiner */
+
+
+    padding: 20px;
+    /* Espaçamento interno do contêiner */
+
+}
+
+
+.logo {
+
+    max-width: 150px;
+    height: auto;
+}
+
+img {
+
+    max-width: 400px;
+    
+}
+
+.centralizar {
+    display: block;
+    width: 600px;
+    margin: auto;
+}
+
+
+h2 {
+
+    color: #cc0000;
+}
+
+
+nav {
+
+    background-color: #333;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+
+
+nav {
+    margin-top: 10px;
+}
+
+nav ul {
+
+
+    list-style-type: none;
+    padding: 0;
+
+
+    margin: 0;
+    display: flex;
+
+
+    justify-content: center;
+}
+
+nav li {
+
+    margin: 5px;
+}
+
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: px;
+}
+
+p {
+
+    margin: 1;
+    text-align: justify;
+
+}
+
+.jogador {
+    width: 200;
+    height: 400;
+}
+
+.direitos {
+    text-align: center;
+}
+
+
+footer {
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 10px 0;
+}
