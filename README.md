@@ -1,15 +1,17 @@
 # Blog do Internacional
 
-[Visitar o blog do Internacional](https://moraiscassia.github.io/site-internacional/)
+[Visitar o blog](https://moraiscassia.github.io/site-internacional/)
 
-Em 2023, escolhi o Sport Club Internacional como tema para praticar HTML e CSS. Queria reunir em um só lugar assuntos que um torcedor pudesse explorar pelo menu, da história do Beira-Rio aos jogadores que marcaram o clube.
+Em 2023, escolhi o Sport Club Internacional para praticar HTML e CSS. Usei um menu comum para conectar cinco páginas, cada uma com sua própria folha de estilo.
 
-O [elenco](elenco.html) retrata aquele momento de 2023. Mantive os nomes, as fotos e o visual da época como registro dessa etapa dos meus estudos.
+## Páginas do projeto
 
-## Como navegar
+[Início](home.html) · [Beira-Rio](beirario.html) · [Títulos](titulos.html) · [Ídolos](idolos.html) · [Elenco de 2023](elenco.html)
 
-Baixe o repositório completo e abra [home.html](home.html) no navegador. Mantenha as imagens e as folhas de estilo na mesma pasta das páginas.
+O elenco, as fotos e o visual retratam a época em que fiz o projeto.
 
-Uma forma de explorar o projeto é começar pelo [Beira-Rio](beirario.html), passar pelos [títulos](titulos.html) e terminar na galeria de [ídolos](idolos.html). Cada página tem sua própria folha de estilo. O menu em comum conecta as cinco páginas por links relativos.
+## Como executar
+
+Baixe o repositório completo e abra `home.html` no navegador. Preserve a estrutura das pastas para que os links, as imagens e os estilos funcionem.
 
 Este é um projeto de estudo independente. As fotografias e os símbolos do clube pertencem aos respectivos titulares.
