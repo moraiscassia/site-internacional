@@ -1,5 +1,7 @@
 # Blog do Internacional
 
+[Visitar o blog do Internacional](https://moraiscassia.github.io/site-internacional/)
+
 Em 2023, escolhi o Sport Club Internacional como tema para praticar HTML e CSS. Queria reunir em um só lugar assuntos que um torcedor pudesse explorar pelo menu, da história do Beira-Rio aos jogadores que marcaram o clube.
 
 O [elenco](elenco.html) retrata aquele momento de 2023. Mantive os nomes, as fotos e o visual da época como registro dessa etapa dos meus estudos.
