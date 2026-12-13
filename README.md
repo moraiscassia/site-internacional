@@ -12,6 +12,6 @@ O elenco, as fotos e o visual retratam a época em que fiz o projeto.
 
 ## Como executar
 
-Baixe o repositório completo e abra `home.html` no navegador. Preserve a estrutura das pastas para que os links, as imagens e os estilos funcionem.
+Baixe o repositório completo e abra `home.html` no navegador. Mantenha as pastas [css](css) e [images](images) ao lado dos arquivos HTML para carregar os estilos e as imagens.
 
 Este é um projeto de estudo independente. As fotografias e os símbolos do clube pertencem aos respectivos titulares.
