@@ -1,17 +1,15 @@
 # Blog do Internacional
 
-[Visitar o blog](https://moraiscassia.github.io/site-internacional/)
+Site de 2023 feito para praticar HTML e CSS. O elenco é o daquela temporada.
 
-Em 2023, escolhi o Sport Club Internacional para praticar HTML e CSS. Usei um menu comum para conectar cinco páginas, cada uma com sua própria folha de estilo.
+[Visitar o blog](https://moraiscassia.github.io/site-internacional/)
 
 ## Páginas do projeto
 
-[Início](home.html) · [Beira-Rio](beirario.html) · [Títulos](titulos.html) · [Ídolos](idolos.html) · [Elenco de 2023](elenco.html)
-
-O elenco, as fotos e o visual retratam a época em que fiz o projeto.
+[Início](home.html) · [Beira-Rio](beirario.html) · [Títulos](titulos.html) · [Ídolos](idolos.html) · [Elenco](elenco.html)
 
 ## Como executar
 
-Baixe o repositório completo e abra `home.html` no navegador. Mantenha as pastas [css](css) e [images](images) ao lado dos arquivos HTML para carregar os estilos e as imagens.
+Baixe o projeto completo e abra `home.html`. Mantenha as pastas [css](css) e [images](images) junto das páginas.
 
-Este é um projeto de estudo independente. As fotografias e os símbolos do clube pertencem aos respectivos titulares.
+Projeto de estudo independente. As fotos e os símbolos do clube pertencem aos respectivos titulares.
